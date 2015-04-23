@@ -3,7 +3,7 @@
     <tr>
       <th>[[:rewind: H o m e|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Home]]</th>
       <th>[[:arrow_backward: P r e v|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved1]]</th>
-      <th>[[:repeat: R e f r e s h  P a g e|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved2]]</th>
+      <th>[[:repeat: Refresh Current Page|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved2]]</th>
       <th>[[N e x t :arrow_forward:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved3]]</th>
       <th>[[L a s t :fast_forward:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved3]]</th>
     </tr>
