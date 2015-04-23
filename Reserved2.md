@@ -1,7 +1,7 @@
 <table>
   <thead>
     <tr>
-      <th>Prev</th>
+      <th>:arrow_backward: Prev</th>
       <th>Current</th>
       <th>Next :arrow_forward:</th>
     </tr>
