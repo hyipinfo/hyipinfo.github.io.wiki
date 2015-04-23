@@ -3,7 +3,7 @@
     <tr>
       <th>Prev</th>
       <th>Current</th>
-      <th>Next:arrow_forward:</th>
+      <th>Next :arrow_forward:</th>
     </tr>
   </thead>
 </table>
