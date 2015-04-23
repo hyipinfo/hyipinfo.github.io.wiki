@@ -1,9 +1,11 @@
 <table>
   <thead>
     <tr>
+      <th>:rewind:</th>
       <th>:arrow_backward: Prev</th>
       <th>Current</th>
       <th>Next :arrow_forward:</th>
+      <th>:fast_forward:</th>
     </tr>
   </thead>
 </table>
