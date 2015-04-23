@@ -1,9 +1,9 @@
 <table>
   <thead>
     <tr>
-      <th>Property</th>
-      <th>Default</th>
-      <th>Description</th>
+      <th>Prev</th>
+      <th>Current</th>
+      <th>Next</th>
     </tr>
   </thead>
 </table>
