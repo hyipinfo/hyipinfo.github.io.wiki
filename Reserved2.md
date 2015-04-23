@@ -1,11 +1,11 @@
 <table>
   <thead>
     <tr>
-      <th>[[:rewind: Home|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Home]]</th>
+      <th>[[:rewind: H o m e|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Home]]</th>
       <th>[[:arrow_backward: P r e v|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved1]]</th>
       <th>[[:repeat: Refresh Current Page :arrow_heading_down:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved2]]</th>
       <th>[[N e x t :arrow_forward:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved3]]</th>
-      <th>[[Last :fast_forward:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved3]]</th>
+      <th>[[L a s t :fast_forward:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved3]]</th>
     </tr>
   </thead>
 </table>
