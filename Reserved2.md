@@ -5,7 +5,7 @@
       <th>[[:arrow_backward: Prev|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved1]]</th>
       <th>[[:repeat: Refresh Current Page :arrow_heading_down:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved2]]</th>
       <th>[[Next :arrow_forward:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved3]]</th>
-      <th>[[:fast_forward:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved3]]</th>
+      <th>[[Last :fast_forward:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved3]]</th>
     </tr>
   </thead>
 </table>
