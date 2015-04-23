@@ -1,7 +1,7 @@
 <table>
   <thead>
     <tr>
-      <th>:rewind:</th>
+      <th>[[:rewind:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Home]]</th>
       <th>[[:arrow_backward: Prev|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved1]]</th>
       <th>Current</th>
       <th>[[Next :arrow_forward:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved3]]</th>
