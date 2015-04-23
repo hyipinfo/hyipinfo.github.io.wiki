@@ -4,7 +4,7 @@
       <th>:rewind:</th>
       <th>:arrow_backward: Prev</th>
       <th>Current</th>
-      <th>Next :arrow_forward:</th>
+      <th>[[Next :arrow_forward:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Reserved3]]</th>
       <th>:fast_forward:</th>
     </tr>
   </thead>
