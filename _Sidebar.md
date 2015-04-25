@@ -1,7 +1,9 @@
-:point_down: You are here:
-
-[![Flow](https://camo.githubusercontent.com/e8ee954236ea5f7fa37274c727c6267f2e3550e5/687474703a2f2f6272616d702e6769746875622e696f2f6a732d73657175656e63652d6469616772616d732f696d616765732f73616d706c652e737667)](https://github.com/bramp/js-sequence-diagrams)
-
+You are browsing **our wiki**:    
+[![HYIP World](https://avatars2.githubusercontent.com/u/11951714?v=3&s=200)](https://github.com/hyipworld)    
+We are **the Organization** under:    
+[![HYIP Project](https://avatars2.githubusercontent.com/u/8466209?v=3&s=460)](https://github.com/hyip)    
+You are here :point_down:         
+[![Flow](https://hyipworld.github.io/images/github/doc/hyipinfo.png)](https://github.com/bramp/js-sequence-diagrams)    
 
 :scroll: Table of Content:
 * [[Home]]
