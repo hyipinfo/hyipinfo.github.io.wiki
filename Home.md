@@ -1,3 +1,19 @@
+<table>
+  <thead>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/hyipteam/hyipteam.github.io/wiki]]</th>
+      <th>[[:arrow_up_small:|https://github.com/hyipworld/hyipworld.github.io/wiki/Home]]</th>
+      <th>:rewind: Home</th>
+      <th>:arrow_backward: Prev</th>
+      <th>[[Refresh|https://github.com/hyip/info/wiki/Home]]</th>
+      <th>[[Next :arrow_forward:|https://github.com/hyip/info/wiki/Writing]]</th>
+      <th>[[Last :fast_forward:|https://github.com/hyip/info/wiki/Reserved5]]</th>
+      <th>:arrow_down_small:</th>
+      <th>[[:arrow_double_down:|https://github.com/hyipworld/hyipworld.github.io/wiki]]</th>
+    </tr>
+  </thead>
+</table>
+
 Welcome to the hyipinfo.github.io wiki!
 
 
