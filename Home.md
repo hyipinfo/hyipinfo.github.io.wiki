@@ -3,7 +3,7 @@
     <tr>
       <th>[[:arrow_double_up:|https://github.com/hyipteam/hyipteam.github.io/wiki/Home]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyip/info/wiki]]</th>
-      <th>[[:rewind:|https://github.com/hyip/rating]] [[Init|https://github.com/hyip/rating]]</th>
+      <th>[[:rewind:|https://github.com/hyip/rating]] [[Key|https://github.com/hyip/rating]]</th>
       <th>[[:arrow_backward:|https://github.com/hyipmonitor/hyipmonitor.github.io]] [[Repo|https://github.com/hyipmonitor/hyipmonitor.github.io]]</th>
       <th>[[:repeat:|Home]] [[Reload|Home]]</th>
       <th>[[Next|Introduction]] [[:arrow_forward:|Introduction]]</th>
@@ -44,4 +44,21 @@ We are **the Organization** under:
 
 ###Mapping
 You are currently here :point_down:         
-[![Flow](https://hyipworld.github.io/images/github/doc/hyipinfo.png)](https://github.com/hyip/info/wiki/%5BFlow%5D-Overall-Flow-Diagram)    
+[![Flow](https://hyipworld.github.io/images/github/doc/hyipinfo.png)](https://github.com/hyip/info/wiki/%5BFlow%5D-Overall-Flow-Diagram) 
+***
+<table>
+  <thead>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/hyipteam/hyipteam.github.io/wiki/Home]]</th>
+      <th>[[:arrow_up_small:|https://github.com/hyip/info/wiki]]</th>
+      <th>[[:rewind:|https://github.com/hyip/rating]] [[Key|https://github.com/hyip/rating]]</th>
+      <th>[[:arrow_backward:|https://github.com/hyipmonitor/hyipmonitor.github.io]] [[Repo|https://github.com/hyipmonitor/hyipmonitor.github.io]]</th>
+      <th>[[:repeat:|Home]] [[Reload|Home]]</th>
+      <th>[[Next|Introduction]] [[:arrow_forward:|Introduction]]</th>
+      <th>[[Last|Reserved3]] [[:fast_forward:|Reserved3]]</th>
+      <th>[[:arrow_down_small:|https://github.com/hyip/rating/wiki/Introduction]]</th>
+      <th>[[:arrow_double_down:|https://github.com/hyipworld/hyipworld.github.io/wiki/Home]]</th>
+    </tr>
+  </thead>
+</table>
+   
