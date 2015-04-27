@@ -3,8 +3,8 @@
     <tr>
       <th>[[:arrow_double_up:|https://github.com/hyipteam/hyipteam.github.io/wiki/Introduction]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyipinfo/hyipinfo.github.io]]</th>
-      <th>:rewind: Intro</th>
-      <th>:arrow_backward: Prev</th>
+      <th>[[:rewind:|Home]] [[Prev|Home]]</th>
+      <th>:arrow_backward: Intro</th>
       <th>[[:repeat:|Introduction]] [[Reload|Introduction]]</th>
       <th>[[Next|Reserved1]] [[:arrow_forward:|Reserved1]]</th>
       <th>[[Last|Reserved3]] [[:fast_forward:|Reserved3]]</th>
@@ -23,8 +23,8 @@ Welcome to the hyipinfo.github.io wiki!
     <tr>
       <th>[[:arrow_double_up:|https://github.com/hyipteam/hyipteam.github.io/wiki/Introduction]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyipinfo/hyipinfo.github.io]]</th>
-      <th>:rewind: Intro</th>
-      <th>:arrow_backward: Prev</th>
+      <th>[[:rewind:|Home]] [[Prev|Home]]</th>
+      <th>:arrow_backward: Intro</th>
       <th>[[:repeat:|Introduction]] [[Reload|Introduction]]</th>
       <th>[[Next|Reserved1]] [[:arrow_forward:|Reserved1]]</th>
       <th>[[Last|Reserved3]] [[:fast_forward:|Reserved3]]</th>
