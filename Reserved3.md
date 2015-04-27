@@ -6,8 +6,8 @@
       <th>[[:rewind:|Introduction]] [[Intro|Introduction]]</th>
       <th>[[:arrow_backward:|Reserved2]] [[Prev|Reserved2]]</th>
       <th>[[:repeat:|Reserved3]] [[Reload|Reserved3]]</th>
-      <th>Next :arrow_forward:</th>
-      <th>Last :fast_forward:</th>
+      <th>Last :arrow_forward:</th>
+      <th>[[Next :fast_forward:|https://github.com/hyip/world/wiki/Introduction]]</th>
      <th>[[:arrow_down_small:|https://github.com/hyip/world/wiki/Introduction]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyipworld/hyipworld.github.io/wiki/Introduction]]</th>
     </tr>
@@ -23,8 +23,8 @@ Reserved3
       <th>[[:rewind:|Introduction]] [[Intro|Introduction]]</th>
       <th>[[:arrow_backward:|Reserved2]] [[Prev|Reserved2]]</th>
       <th>[[:repeat:|Reserved3]] [[Reload|Reserved3]]</th>
-      <th>Next :arrow_forward:</th>
-      <th>Last :fast_forward:</th>
+      <th>Last :arrow_forward:</th>
+      <th>[[Next :fast_forward:|https://github.com/hyip/world/wiki/Introduction]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/world/wiki/Introduction]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyipworld/hyipworld.github.io/wiki/Introduction]]</th>
     </tr>
