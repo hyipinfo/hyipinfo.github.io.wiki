@@ -46,7 +46,7 @@ We are **the Organization** under:
 
 ###Mapping
 You are currently here :point_down:         
-[![Flow](https://hyipworld.github.io/images/github/doc/hyipinfo.png)](https://github.com/hyip/info/wiki/%5BMapping%5D-Overall) 
+[![Flow](https://hyipworld.github.io/images/github/doc/hyipinfo.png)](https://github.com/hyip/info/wiki/maps) 
 ***
 <table>
   <thead>
